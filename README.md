@@ -1,4 +1,4 @@
-# Python-Practical--AishwaryTiwari---RU-25-10121-
+# Python-Practical-AishwaryTiwari-RU-25-10121
 
 # Python Programming Practical Assignment
 
