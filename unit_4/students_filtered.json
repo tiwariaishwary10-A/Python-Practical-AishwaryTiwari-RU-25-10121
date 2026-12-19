@@ -1,0 +1,93 @@
+{
+    "threshold": 60,
+    "summary_all_students": {
+        "count": 12,
+        "mean": 68.33,
+        "min": 45.0,
+        "max": 91.0
+    },
+    "summary_by_branch": {
+        "CSE": {
+            "count": 3,
+            "mean": 75.0,
+            "min": 63.0,
+            "max": 88.0
+        },
+        "Civil": {
+            "count": 3,
+            "mean": 62.0,
+            "min": 45.0,
+            "max": 82.0
+        },
+        "ECE": {
+            "count": 3,
+            "mean": 74.33,
+            "min": 55.0,
+            "max": 91.0
+        },
+        "Mechanical": {
+            "count": 3,
+            "mean": 62.0,
+            "min": 48.0,
+            "max": 71.0
+        }
+    },
+    "filtered_records": [
+        {
+            "ID": 101,
+            "Name": "Aarav Sharma",
+            "Branch": "CSE",
+            "Score": 88.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 102,
+            "Name": "Diya Patel",
+            "Branch": "CSE",
+            "Score": 74.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 104,
+            "Name": "Sneha Iyer",
+            "Branch": "ECE",
+            "Score": 91.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 106,
+            "Name": "Meera Nair",
+            "Branch": "Mechanical",
+            "Score": 67.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 108,
+            "Name": "Ananya Das",
+            "Branch": "Civil",
+            "Score": 82.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 109,
+            "Name": "Ishaan Gupta",
+            "Branch": "CSE",
+            "Score": 63.0,
+            "Status": "Inactive"
+        },
+        {
+            "ID": 110,
+            "Name": "Pooja Reddy",
+            "Branch": "ECE",
+            "Score": 77.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 111,
+            "Name": "Aditya Joshi",
+            "Branch": "Mechanical",
+            "Score": 71.0,
+            "Status": "Active"
+        }
+    ]
+}

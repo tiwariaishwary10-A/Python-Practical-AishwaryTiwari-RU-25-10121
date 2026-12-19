@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Student Score Report</title>
+  <style>
+    body   { font-family: Segoe UI, Arial, sans-serif; margin: 30px; background: #f4f6f8; color: #222; }
+    h1     { color: #1f4e79; }
+    table  { border-collapse: collapse; width: 100%; max-width: 760px; margin-bottom: 30px;
+              background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.12); }
+    th     { background: #1f4e79; color: #fff; padding: 10px; text-align: left; }
+    td     { padding: 9px 10px; border-bottom: 1px solid #e0e0e0; }
+    tr:nth-child(even) td { background: #f0f5fa; }
+    .active   { color: #1b7a3d; font-weight: bold; }
+    .inactive { color: #b3261e; font-weight: bold; }
+    .note  { color: #555; }
+  </style>
+</head>
+<body>
+  <h1>Student Score Report</h1>
+  <p class="note">Students scoring &ge; 60 &mdash; 8 of 12 records
+     (class mean 68.33, min 45.0, max 91.0).</p>
+
+  <h2>Filtered Records</h2>
+  <table>
+    <thead><tr><th>ID</th><th>Name</th><th>Branch</th><th>Score</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>101</td><td>Aarav Sharma</td><td>CSE</td><td>88.0</td><td><span class='active'>Active</span></td></tr>
+      <tr><td>102</td><td>Diya Patel</td><td>CSE</td><td>74.0</td><td><span class='active'>Active</span></td></tr>
+      <tr><td>104</td><td>Sneha Iyer</td><td>ECE</td><td>91.0</td><td><span class='active'>Active</span></td></tr>
+      <tr><td>106</td><td>Meera Nair</td><td>Mechanical</td><td>67.0</td><td><span class='active'>Active</span></td></tr>
+      <tr><td>108</td><td>Ananya Das</td><td>Civil</td><td>82.0</td><td><span class='active'>Active</span></td></tr>
+      <tr><td>109</td><td>Ishaan Gupta</td><td>CSE</td><td>63.0</td><td><span class='inactive'>Inactive</span></td></tr>
+      <tr><td>110</td><td>Pooja Reddy</td><td>ECE</td><td>77.0</td><td><span class='active'>Active</span></td></tr>
+      <tr><td>111</td><td>Aditya Joshi</td><td>Mechanical</td><td>71.0</td><td><span class='active'>Active</span></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Summary by Branch (all students)</h2>
+  <table>
+    <thead><tr><th>Branch</th><th>Count</th><th>Mean</th><th>Min</th><th>Max</th></tr></thead>
+    <tbody>
+      <tr><td>CSE</td><td>3</td><td>75.0</td><td>63.0</td><td>88.0</td></tr>
+      <tr><td>Civil</td><td>3</td><td>62.0</td><td>45.0</td><td>82.0</td></tr>
+      <tr><td>ECE</td><td>3</td><td>74.33</td><td>55.0</td><td>91.0</td></tr>
+      <tr><td>Mechanical</td><td>3</td><td>62.0</td><td>48.0</td><td>71.0</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

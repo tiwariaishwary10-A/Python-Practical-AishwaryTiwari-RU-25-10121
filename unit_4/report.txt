@@ -1,0 +1,26 @@
+==================================================
+          SERVER LOG ANALYSIS REPORT
+==================================================
+Source file      : server.log
+Log period       : 2025-01-15 09:02:48  ->  2025-01-15 10:00:01
+
+FILE STATISTICS
+--------------------------------------------------
+  Total lines      : 30
+  Total words      : 188
+  Total characters : 1626
+
+SEVERITY BREAKDOWN
+--------------------------------------------------
+  INFO     :  20  ( 66.7%)
+  WARNING  :   6  ( 20.0%)
+  ERROR    :   4  ( 13.3%)
+
+TOP 5 MOST FREQUENT WORDS (message text)
+--------------------------------------------------
+  1. successfully     10 times
+  2. request           8 times
+  3. completed         7 times
+  4. processed         6 times
+  5. scheduled         5 times
+==================================================
